@@ -120,8 +120,11 @@ class ConexaoBD:
     
     def iniciar_transacao(self):
         if self.verificar_conexao():
-            self.conexao.start_transaction()
-    
+            try:
+                self.conexao.commit() #Garante que qualquer transação anterior seja finalizada antes de iniciar uma nova
+                self.conexao.start_transaction()
+            except Exception:
+                pass
     def confirmar_transacao(self):
         if self.verificar_conexao():
             self.conexao.commit()
