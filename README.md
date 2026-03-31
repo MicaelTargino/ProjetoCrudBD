@@ -28,4 +28,5 @@ docker-compose up --build
 
 3. Aguarde os containers iniciarem e acesse:
    - Aplicação: http://localhost:8501
+   - phpMyAdmin: http://localhost:8080 (usuário: usuario, senha: senha123)
    - MySQL: localhost:3306 (usuário: usuario, senha: senha123)
