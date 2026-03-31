@@ -5,7 +5,7 @@ Sistema CRUD completo para gerenciamento de supermercado com Docker, MySQL e Str
 
 ## Diagrama UML
 
-![Diagrama UML de Classes](./diagrama_uml.png)
+![Diagrama UML de Classes](./NEWGRAMA.png)
 
 
 ## Tecnologias Utilizadas
